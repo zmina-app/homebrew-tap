@@ -1,13 +1,13 @@
 cask "zmina" do
-  version "1.10.0"
+  version "1.11.0"
 
   on_arm do
-    sha256 "86f3be2d98f52c502870682709f2fd261e431a84e49aa60e8b3af5a36d42140b"
+    sha256 "eb9eab995498199135566476d58b759cdfbbf8a9e35b7ede1d0d3987677dd014"
 
     url "https://releases.zmina.app/zmina-#{version}-aarch64.dmg"
   end
   on_intel do
-    sha256 "169c4fe5ce71614f4b7a95186e061cd73e52c9fb22e8eb44ec6c4a900d058533"
+    sha256 "4fdbf144c0b6b96a61c4a7fd3a249213e44fdaa5b78af2b6aae59dd7801aaab0"
 
     url "https://releases.zmina.app/zmina-#{version}.dmg"
   end
